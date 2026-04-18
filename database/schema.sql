@@ -148,7 +148,7 @@ CREATE TABLE IF NOT EXISTS product_reports (
 -- =============================================
 INSERT INTO users (id, name, email, password, campus, whatsapp, profile_image, is_admin)
 VALUES (999, 'Admin(Willz)', 'admin@sellout.gh', '$2a$10$Dp7i8y1dDRdLB.XgGe/wUe1B/VpC5udTFOgGTCHkMGrz..mm6PRT.', 'UENR Campus', '+233547793444', 'http://localhost:3000/assets/admin.png', 1)
-ON DUPLICATE KEY UPDATE name=name;
+ON DUPLICATE KEY UPDATE name=name;0
 
 INSERT INTO products (user_id, title, description, category, product_condition, price, campus, image_url, status) VALUES
 (999, 'iPhone 13 Pro - 128GB Sierra Blue', 'Neatly used iPhone 13 Pro. Battery health 88%. Comes with original cable and a case. No scratches on screen.', 'Electronics', 'Used', 8500.00, 'Legon Campus', 'https://images.unsplash.com/photo-1632661674596-df8be070a5c5?w=800', 'available'),
