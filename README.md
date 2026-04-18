@@ -2,12 +2,12 @@
 
 **Live Demo:** [https://sellout-campus.vercel.app](https://sellout-campus.vercel.app)
 
-A full-stack web application for university students to buy and sell used items within their campus community. Built with Node.js, Express, MySQL, and vanilla JavaScript.
+A full-stack web application for university students to buy and sell all kinds of items (both new and used) within their campus community. Built with Node.js, Express, MySQL, and vanilla JavaScript.
 
 ## Features
 
 - **User Authentication**: Secure registration and login with local JWT or **Google Sign-In**
-- **Product Management**: Create, read, update, and delete product listings
+- **Product Management**: Create, read, update, and delete product listings (supports both new and used items)
 - **Multi-Image Upload**: Support for up to 5 images per product with gallery view
 - **Wishlist/Favorites**: Save items for later and view them in a dedicated page
 - **Seller Reviews**: Rate and review sellers with star ratings (1-5) to build trust
@@ -21,7 +21,7 @@ A full-stack web application for university students to buy and sell used items 
   - **Campus Analytics** with per-campus breakdowns
 - **CSV Data Export**: Export users and products tables to CSV files
 - **Dark Mode**: Full dark mode toggle with theme persistence and dark-aware charts
-- **Search & Filtering**: Full-text search, category, condition, campus, and price range filters
+- **Search & Filtering**: Full-text search, category, condition (New, Like New, Good, Fair), campus, and price range filters
 - **WhatsApp Integration**: Direct buyer-seller communication via WhatsApp
 - **Campus-Based**: Filter listings by university/campus
 - **Responsive Design**: Mobile-first, works on all screen sizes
@@ -354,5 +354,4 @@ The `database/schema.sql` file includes seed data with a demo user and 12 sample
 ```bash
 mysql -u root -p < database/schema.sql
 ```
-   
- 
+ 
